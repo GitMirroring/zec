@@ -1,4 +1,4 @@
-AC_INIT([Z-Shell Empire Client],[0.12],[schizo@debian.org],[zec])
+AC_INIT([Z-Shell Empire Client],[0.12],[clint@debian.org],[zec])
 AM_INIT_AUTOMAKE(zec, 0.12)
 AC_PREREQ(2.59)
 
